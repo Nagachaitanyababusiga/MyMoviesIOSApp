@@ -14,6 +14,7 @@ struct Constants{
     static let searchString: String = "Search"
     static let downloadString: String = "Download"
     static let playString: String = "Play"
+    static let trendingMovieString = "Trending Movies"
     
     static let homeIconString: String = "house"
     static let upcomingIconString: String = "play.circle"
@@ -21,6 +22,8 @@ struct Constants{
     static let downloadIconString: String = "arrow.down.to.line"
     
     static let testTitleURL = "https://i0.wp.com/picjumbo.com/wp-content/uploads/sunset-wallpaper-free-image.jpeg?w=600&quality=80"
+    static let testTitleURL2 = "https://i0.wp.com/picjumbo.com/wp-content/uploads/sunset-wallpaper-free-image.jpeg?w=600&quality=80"
+    static let testTitleURL3 = "https://i0.wp.com/picjumbo.com/wp-content/uploads/sunset-wallpaper-free-image.jpeg?w=600&quality=80"
     
 }
 
