@@ -11,7 +11,7 @@ struct ContentView: View {
     var body: some View {
         TabView{
             Tab(Constants.homeString,systemImage: Constants.homeIconString){
-                Text(Constants.homeString)
+                HomeView()
             }
             Tab(Constants.upcomingString,systemImage: Constants.upcomingIconString){
                 Text(Constants.upcomingString)
@@ -21,6 +21,12 @@ struct ContentView: View {
             }
             Tab(Constants.downloadString,systemImage: Constants.downloadIconString){
                 Text(Constants.downloadString)
+            }
+        }
+        .onAppear{
+            if let config = APIConfig.shared {
+                print(config.tmdbBaseURL)
+                print(config.tmdbAPIKey)
             }
         }
     }
